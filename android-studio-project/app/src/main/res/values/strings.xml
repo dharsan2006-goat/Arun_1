@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Review Analyzer</string>
+    <string name="app_subtitle">AI-Powered Fake Review Detection</string>
+    <string name="accuracy_info">Powered by BERT AI Technology • 89.9% Accuracy</string>
+    
+    <!-- Main Activity -->
+    <string name="platform_analysis">Platform Analysis</string>
+    <string name="platform_analysis_desc">Analyze reviews from Amazon, Flipkart &amp; more</string>
+    <string name="custom_review">Custom Review</string>
+    <string name="custom_review_desc">Paste or type any review to analyze</string>
+    <string name="start">Start</string>
+    
+    <!-- Platform Activity -->
+    <string name="choose_platform">Choose Platform</string>
+    <string name="choose_platform_desc">Select an e-commerce platform to analyze reviews</string>
+    <string name="amazon">Amazon</string>
+    <string name="amazon_desc">World\'s largest online marketplace</string>
+    <string name="flipkart">Flipkart</string>
+    <string name="flipkart_desc">India\'s leading e-commerce platform</string>
+    <string name="opspam">OpSpam Dataset</string>
+    <string name="opspam_desc">Deceptive opinion spam corpus</string>
+    
+    <!-- Product Activity -->
+    <string name="select_product">Select Product</string>
+    <string name="search_products">Search products...</string>
+    <string name="reviews">reviews</string>
+    
+    <!-- Analysis Activity -->
+    <string name="review_analysis">Review Analysis</string>
+    <string name="total_reviews">Total Reviews</string>
+    <string name="fake_reviews">Fake Reviews</string>
+    <string name="real_reviews">Real Reviews</string>
+    <string name="analyzing_reviews">Analyzing reviews...</string>
+    
+    <!-- Custom Review Activity -->
+    <string name="custom_review_analysis">Custom Review Analysis</string>
+    <string name="custom_review_desc2">Enter a review to analyze if it\'s fake or real</string>
+    <string name="review_text">Review Text</string>
+    <string name="paste_review_hint">Paste or type a review here...</string>
+    <string name="analyze_review">Analyze Review</string>
+    <string name="analysis_result">Analysis Result</string>
+    <string name="prediction">Prediction:</string>
+    <string name="confidence">Confidence: %.1f%%</string>
+    <string name="reasoning">Reasoning:</string>
+    <string name="reasoning_default">This review appears to be fake due to overly enthusiastic language...</string>
+    
+    <!-- Review Item -->
+    <string name="review_number">Review #%d:</string>
+    <string name="analysis_prefix">Analysis:</string>
+    <string name="key_indicators_prefix">Key Indicators:</string>
+    <string name="no_indicators">None detected</string>
+    
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="error">Error</string>
+    <string name="loading">Loading...</string>
+    <string name="network_error">Network error: %s</string>
+    <string name="failed_to_load">Failed to load %s</string>
+    <string name="please_enter_review">Please enter a review to analyze</string>
+    
+    <!-- Content Descriptions -->
+    <string name="app_icon">App Icon</string>
+    <string name="platform_icon">Platform</string>
+    <string name="search_icon">Search</string>
+    <string name="custom_review_icon">Custom Review</string>
+</resources>

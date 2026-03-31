@@ -1,0 +1,11 @@
+App Name: Review Analyzer 
+Version: 1.0 
+Package: com.reviewanalyzer 
+Build Date: 31-03-2026 13:24:20.90 
+ 
+Instructions: 
+1. Open this folder in Android Studio 
+2. Wait for Gradle sync to complete 
+3. Build -> Build Bundle(s)/APK(s) -> Build APK(s) 
+4. Find APK in: app/build/outputs/apk/debug/ 
+ 
